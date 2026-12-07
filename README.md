@@ -12,7 +12,7 @@ project*) and present it in an interactive dashboard.
 - At least **2 survival models**: one simple (e.g. Cox) and one complex (e.g. RSF, gradient boosting, DeepSurv)
 - Evaluation with at least **two metrics** and a justified model choice
 - **Dashboard** (Streamlit template in `app/app.py`): data analysis + survival prediction for user input
-- Documentation: this README (replace this text), markdown in the notebooks, AI usage declaration
+- Documentation: this README (replace this text) and markdown in the notebooks
 - **Meaningful commits by both team members** over the whole project period
 - Presentation (15 min incl. live demo) in the last unit - attendance is mandatory
 
