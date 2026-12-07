@@ -1,0 +1,35 @@
+[project]
+name = "smra-project"
+version = "2026.1"
+description = "SMRA group project - survival analysis dashboard"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "smra-data[explorer,survset]",
+    "lifelines>=0.30.3",
+    "scikit-survival>=0.28",
+    "scikit-learn",
+    "torch",
+    "torchsurv>=0.2",
+    "optuna",
+    "reliability>=0.9",
+    "hazardous>=0.2",
+    "streamlit>=1.46",
+    "plotly",
+    "matplotlib",
+    "seaborn",
+    "joblib",
+    "ipykernel",
+    "ipywidgets",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+smra-data = { git = "https://github.com/fhtw-smartmaintenance/smra-data", branch = "main" }
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
