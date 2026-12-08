@@ -18,6 +18,7 @@
   "customizations": {
     "vscode": {
       "settings": {
+        "workbench.colorTheme": "Default Light Modern",
         "python.defaultInterpreterPath": "${containerWorkspaceFolder}/.venv/bin/python",
         "jupyter.notebookFileRoot": "${fileDirname}"
       },

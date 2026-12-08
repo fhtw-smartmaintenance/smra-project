@@ -15,6 +15,7 @@ dependencies = [
     "hazardous>=0.2",
     "streamlit>=1.46",
     "plotly",
+    "nbformat>=4.2.0",
     "matplotlib",
     "seaborn",
     "joblib",
